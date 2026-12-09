@@ -1,0 +1,16 @@
+{
+  "name": "Gestión de Morosos · Instituto Leloir",
+  "short_name": "Morosos",
+  "description": "Seguimiento de cuotas, matrícula y cobranza del Instituto Leloir.",
+  "lang": "es-AR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a241c",
+  "theme_color": "#0a241c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
